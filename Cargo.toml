@@ -1,0 +1,12 @@
+[package]
+name = "burrow"
+version = "0.1.0"
+edition = "2021"
+description = "A fast TUI disk space analyzer"
+
+[dependencies]
+ratatui = "0.29"
+rayon = "1"
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,7 @@
+# Rust build artifacts
+/target
+
+# macOS
+.DS_Store
+
+# Note: Cargo.lock is intentionally committed (this is a binary, not a library).
